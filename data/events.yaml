@@ -43,6 +43,21 @@
 #    text:
 #  description: |
 #    ...
+- title: NCAS Game Night at the Geekery
+  img:
+    src: /img/events/2026/05/Geekery/Geekery.jpg
+    alt: Cassie and Whisky at the Geekery.
+  times:
+  - start: !!timestamp 2026-12-20 16:00:00 -4
+    end: !!timestamp 2026-12-20 20:00:00 -4
+  address:
+    link: https://maps.app.goo.gl/GPs6yEJcGj5QfQLf6
+    text: 'Gamers Geekery & Tavern (107 Edinburgh South Drive #213, Cary, NC 27511)'
+  buttons:
+  - link: https://forms.gle/BPFw9cVJgoQoKv9YA
+    text: Sign up for free!
+  description: |
+    Well hello everyone, it has been a moment! Time has gone by way too fast in this last half of the year. Let's have one last game night before the year is out on December 20th from 4PM to 8PM!
 - title: Wheels Furmeet Returns for the Fall!
   img:
     src: /img/events/2026/10/ncaswheels.jpg
